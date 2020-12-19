@@ -8,3 +8,5 @@ You should make sure that both IDA and the server match in their TLS configurati
 
 ### lumina: Invalid remote certificate
 You are trying to connect to a server that IDA doesn't trust. Make sure that "hexrays.crt" matches the server's certificate.
+
+Note: "hexrays.crt" may be present in IDA's install directory or in "%APPDATA%\Hex-Rays\IDA Pro".
